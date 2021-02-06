@@ -1,2 +1,1 @@
-Welcome to the **LightEngine** wiki!<br/>
-It is currently under development.
+Welcome to the **Spike** wiki!
